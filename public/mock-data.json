@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "name": "Morning Focus Session",
+    "rating": "great"
+  },
+  {
+    "id": 102,
+    "name": "Coffee Shop Notes",
+    "rating": "average"
+  },
+  {
+    "id": 103,
+    "name": "API Retry Strategy",
+    "rating": "great"
+  },
+  {
+    "id": 104,
+    "name": "Design Review",
+    "rating": "average"
+  },
+  {
+    "id": 105,
+    "name": "Release Checklist",
+    "rating": "poor"
+  },
+  {
+    "id": 106,
+    "name": "Bug Bash Findings",
+    "rating": "average"
+  },
+  {
+    "id": 107,
+    "name": "Routing Cleanup",
+    "rating": "great"
+  },
+  {
+    "id": 108,
+    "name": "Accessibility Pass",
+    "rating": "great"
+  },
+  {
+    "id": 109,
+    "name": "Metrics Snapshot",
+    "rating": "average"
+  },
+  {
+    "id": 110,
+    "name": "State Management Notes",
+    "rating": "poor"
+  },
+  {
+    "id": 111,
+    "name": "Search Prototype",
+    "rating": "great"
+  },
+  {
+    "id": 112,
+    "name": "Image Optimization",
+    "rating": "average"
+  }
+]
